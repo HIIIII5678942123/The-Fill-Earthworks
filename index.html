@@ -7,8 +7,8 @@
   <meta name="description" content="The Fill Earthworks ให้บริการงานถมที่ดิน เคลียร์ริ่งพื้นที่ ถมทำถนน ปรับระดับ และเตรียมพื้นที่เกษตรกรรม พร้อมเครื่องมือคำนวณปริมาณดินถมและโปรโมชั่นประเมินหน้างานฟรี พร้อมใบเสนอราคา">
   <title>The Fill Earthworks | บริการถมที่ดิน ปรับระดับพื้นที่ และเครื่องมือคำนวณปริมาณดินถม</title>
   <link rel="icon" type="image/png" href="./brand/logo-color-circle.png">
-  <script type="module" crossorigin src="./assets/index-MVl66zz9.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BwL1RwCP.css">
+  <script type="module" crossorigin src="./assets/index-CGW8KOC-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BiQyRDsc.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
@@ -519,12 +519,31 @@
                       </svg>
                     </span>
                     <span class="boundary-card__body">
-                      <strong>เว้นสโลปขอบแปลง 1:1</strong>
-                      <span>ไม่มีกำแพงกันดิน — เผื่อลาดเอียงกันดินสไลด์</span>
+                      <strong>เว้นสโลปขอบแปลง (ปรับค่าได้)</strong>
+                      <span>ไม่มีกำแพงกันดิน — ปรับอัตราส่วนลาดเอียงได้เอง</span>
                     </span>
                   </label>
                 </div>
               </fieldset>
+
+              <div id="slope-config-panel" class="slope-config" hidden>
+                <div class="slope-config__head">
+                  <label for="in-slope-ratio">อัตราส่วนสโลปขอบแปลง (สูง 1 : ฐานลาด)</label>
+                  <span id="slope-angle-hint" class="height-unit-hint">1:1 · มุม ~45.0°</span>
+                </div>
+                <div class="slope-config__controls">
+                  <div class="slope-ratio-input-wrap">
+                    <span class="slope-ratio-prefix" aria-hidden="true">1 :</span>
+                    <input id="in-slope-ratio" type="number" min="0.1" max="5" step="0.1" value="1" aria-label="ตัวเลขสัดส่วนฐานลาดต่อความสูง 1">
+                  </div>
+                  <div class="slope-presets" aria-label="สัดส่วนสโลปมาตรฐาน">
+                    <button class="slope-chip" type="button" data-slope-ratio="0.5">1:0.5</button>
+                    <button class="slope-chip is-active" type="button" data-slope-ratio="1">1:1</button>
+                    <button class="slope-chip" type="button" data-slope-ratio="1.5">1:1.5</button>
+                    <button class="slope-chip" type="button" data-slope-ratio="2">1:2</button>
+                  </div>
+                </div>
+              </div>
 
               <div class="calc-submit-row">
                 <button id="btn-calculate" class="btn btn--primary" type="button">คำนวณปริมาณดินถม</button>
