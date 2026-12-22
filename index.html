@@ -7,8 +7,8 @@
   <meta name="description" content="The Fill Earthworks ให้บริการงานถมที่ดิน เคลียร์ริ่งพื้นที่ ถมทำถนน ปรับระดับ และเตรียมพื้นที่เกษตรกรรม พร้อมเครื่องมือคำนวณปริมาณดินถมและโปรโมชั่นประเมินหน้างานฟรี พร้อมใบเสนอราคา">
   <title>The Fill Earthworks | บริการถมที่ดิน ปรับระดับพื้นที่ และเครื่องมือคำนวณปริมาณดินถม</title>
   <link rel="icon" type="image/png" href="./brand/logo-color-circle.png">
-  <script type="module" crossorigin src="./assets/index-h5b_3TAZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bv-UIc4O.css">
+  <script type="module" crossorigin src="./assets/index-CPuJ3T0R.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DL_c45bF.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
@@ -56,6 +56,9 @@
         <span>เมนู</span>
       </button>
     </div>
+    <svg id="scroll-progress-bar" class="scroll-progress" viewBox="0 0 1000 3" preserveAspectRatio="none" aria-hidden="true">
+      <rect id="scroll-progress-fill" x="0" y="0" width="0" height="3" fill="#C99E52"></rect>
+    </svg>
   </header>
 
   <!-- Mobile Drawer -->
@@ -78,6 +81,7 @@
   <main id="main-content">
     <!-- Hero Section -->
     <section id="top" class="hero">
+      <canvas id="hero-topo-canvas" class="hero__canvas" aria-hidden="true"></canvas>
       <div class="container hero__grid">
         <div>
           <div class="hero__promo-pill">
@@ -215,6 +219,14 @@
                 <text x="210" y="151" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ชั้นที่ 1 — บดอัดแน่น ลดโพรงอากาศ</text>
                 <text x="210" y="28" text-anchor="middle" font-size="12" fill="#014D43" font-weight="700">โครงสร้างการถมบดอัดทีละชั้น (Air Voids ต่ำ)</text>
               </svg>
+              <div class="lab-sim-bar">
+                <button id="btn-sim-load" class="btn btn--secondary lab-sim-btn" type="button" aria-pressed="false">
+                  ทดสอบรับน้ำหนักและฤดูฝน
+                </button>
+                <p id="lab-sim-status" class="lab-sim-status" role="status" aria-live="polite">
+                  สถานะเริ่มต้น: กดปุ่มเพื่อจำลองแรงกดสิ่งปลูกสร้างและน้ำฝน
+                </p>
+              </div>
             </div>
 
             <div>
@@ -281,45 +293,70 @@
           </p>
         </header>
 
-        <div id="materials-tabs" class="materials-tabs" role="tablist" aria-label="ตัวกรองประเภทวัสดุ">
-          <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-material-filter="all">ทั้งหมด</button>
-          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-material-filter="soil">ประเภทของดิน</button>
-          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-material-filter="rock">ประเภทของหิน</button>
+        <div class="materials-toolbar">
+          <div id="materials-tabs" class="materials-tabs" role="tablist" aria-label="ตัวกรองประเภทวัสดุ">
+            <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-material-filter="all">ทั้งหมด</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-material-filter="soil">ประเภทของดิน</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-material-filter="rock">ประเภทของหิน</button>
+          </div>
+
+          <div id="materials-usecase-bar" class="materials-usecase" role="group" aria-label="แนะนำวัสดุตามลักษณะงาน">
+            <span class="materials-usecase__label">แนะนำตามลักษณะงาน:</span>
+            <button class="usecase-pill is-active" type="button" data-use-case="all" aria-pressed="true">ทุกประเภทงาน</button>
+            <button class="usecase-pill" type="button" data-use-case="building" aria-pressed="false">สร้างบ้าน / อาคาร</button>
+            <button class="usecase-pill" type="button" data-use-case="road" aria-pressed="false">ทำถนน / ลานจอดรถ</button>
+            <button class="usecase-pill" type="button" data-use-case="garden" aria-pressed="false">จัดสวน / การเกษตร</button>
+          </div>
         </div>
 
         <div id="materials-grid" class="materials-grid">
-          <article class="material-card" data-material-category="soil">
-            <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+          <article class="material-card" data-material-category="soil" data-use-cases="garden">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">หน้าดิน</h3>
             <p class="material-card__summary">ดินชั้นบนที่มีอินทรียวัตถุ เหมาะสำหรับงานปรับภูมิทัศน์ จัดสวน หรือเตรียมพื้นที่เพื่อการเกษตรและการเพาะปลูก</p>
             <div class="survey-frame survey-frame--light survey-frame--sample">
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหน้าดินจริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="หน้าดิน">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
-          <article class="material-card" data-material-category="soil">
-            <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+          <article class="material-card" data-material-category="soil" data-use-cases="building road">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">ดินดาน / ดินซีแล็ก</h3>
             <p class="material-card__summary">เนื้อดินมีความแน่นและยึดเกาะตัวได้ดี เหมาะกับงานถมเพื่อรองรับน้ำหนัก งานถนน ลานจอดรถ และงานถมบดอัด</p>
             <div class="survey-frame survey-frame--light survey-frame--sample">
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างดินดาน / ดินซีแล็กจริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="ดินดาน / ดินซีแล็ก">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
-          <article class="material-card" data-material-category="soil">
-            <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+          <article class="material-card" data-material-category="soil" data-use-cases="garden">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--soil">ประเภทของดิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">ดินเปียก / ดินดำ</h3>
             <p class="material-card__summary">ดินที่มีความชื้นและเนื้อดินสีเข้ม เหมาะกับการถมปรับพื้นที่ตามสภาพหน้างานหรือรอการเซตตัวตามการใช้งาน</p>
             <div class="survey-frame survey-frame--light survey-frame--sample">
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างดินเปียก / ดินดำจริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="ดินเปียก / ดินดำ">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
-          <article class="material-card" data-material-category="rock">
-            <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+          <article class="material-card" data-material-category="rock" data-use-cases="building road">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">หิน</h3>
             <ul class="material-card__sublist">
               <li>1.1 หินเบอร์ ¾</li>
@@ -330,26 +367,35 @@
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหินเบอร์ ¾ และหินเกร็ด ⅜ จริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="หินเบอร์ ¾ / หินเกร็ด ⅜">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
-          <article class="material-card" data-material-category="rock">
-            <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+          <article class="material-card" data-material-category="rock" data-use-cases="building road">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">หินคลุก</h3>
             <p class="material-card__summary">หินผสมฝุ่นหินที่บดอัดแน่นได้ดี ใช้สำหรับทำชั้นรองพื้นถนน ลานจอดรถ และปรับความแข็งแรงของผิวทาง</p>
             <div class="survey-frame survey-frame--light survey-frame--sample">
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหินคลุกจริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="หินคลุก">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
-          <article class="material-card" data-material-category="rock">
-            <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+          <article class="material-card" data-material-category="rock" data-use-cases="road">
+            <div class="material-card__head-row">
+              <span class="material-card__badge material-card__badge--rock">ประเภทของหิน</span>
+              <span class="material-card__rec-pill" hidden>เหมาะกับงานนี้</span>
+            </div>
             <h3 class="material-card__title">ลูกรัง</h3>
             <p class="material-card__summary">วัสดุลูกรังสำหรับงานบดอัด ทำถนนชั่วคราว ถนนเข้าพื้นที่ และงานปรับระดับที่ต้องการความแน่นตัวสูง</p>
             <div class="survey-frame survey-frame--light survey-frame--sample">
               <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
               <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างลูกรังจริง</p>
             </div>
+            <button class="material-card__action" type="button" data-select-material="ลูกรัง">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
         </div>
       </div>
@@ -584,6 +630,19 @@
               <p id="out-formula-line" class="calc-dashboard__formula">20 × 20 ม. (400 ตร.ม.) × 1.00 ม. = 400 ลบ.ม.</p>
             </div>
 
+            <div class="iso-stage">
+              <div class="iso-stage__bar">
+                <span class="iso-stage__title">โมเดลปริมาตร 3 มิติ (ลากเพื่อหมุนมุมมอง)</span>
+                <span id="iso-angle-readout" class="iso-stage__angle tabular-nums">มุมมอง 35°</span>
+              </div>
+              <svg id="iso-preview-svg" class="iso-stage__svg" viewBox="0 0 380 215" role="img" aria-label="แบบจำลองปริมาตรดินถม 3 มิติแบบหมุนมุมมองได้"></svg>
+              <div class="iso-stage__controls">
+                <button id="btn-iso-left" class="iso-ctrl-btn" type="button" aria-label="หมุนโมเดลไปทางซ้าย">↺ หมุนซ้าย</button>
+                <button id="btn-iso-reset" class="iso-ctrl-btn" type="button">มุมมาตรฐาน</button>
+                <button id="btn-iso-right" class="iso-ctrl-btn" type="button" aria-label="หมุนโมเดลไปทางขวา">หมุนขวา ↻</button>
+              </div>
+            </div>
+
             <div class="calc-spec-body">
               <dl class="calc-spec-list">
                 <div class="calc-spec-row">
@@ -752,18 +811,18 @@
               <div class="form-grid form-grid--2col">
                 <div class="field">
                   <label for="cf-name">ชื่อผู้ติดต่อ *</label>
-                  <input id="cf-name" name="name" type="text" maxlength="80" required placeholder="ระบุชื่อหรือชื่อบริษัท">
+                  <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="ระบุชื่อหรือชื่อบริษัท">
                 </div>
                 <div class="field">
                   <label for="cf-contact">เบอร์โทรศัพท์ หรือ LINE ID *</label>
-                  <input id="cf-contact" name="contact" type="text" maxlength="60" required placeholder="เช่น 096-xxx-xxxx หรือ @lineid">
+                  <input id="cf-contact" name="contact" type="text" autocomplete="tel" maxlength="60" required placeholder="เช่น 096-xxx-xxxx หรือ @lineid">
                 </div>
               </div>
 
               <div class="form-grid form-grid--2col">
                 <div class="field">
                   <label for="cf-location">ทำเลหน้างาน (ตำบล/อำเภอ/จังหวัด) *</label>
-                  <input id="cf-location" name="location" type="text" maxlength="120" required placeholder="เช่น อ.องครักษ์ จ.นครนายก">
+                  <input id="cf-location" name="location" type="text" autocomplete="street-address" maxlength="120" required placeholder="เช่น อ.องครักษ์ จ.นครนายก">
                 </div>
                 <div class="field">
                   <label for="cf-service">บริการที่ต้องการ</label>
