@@ -7,8 +7,8 @@
   <meta name="description" content="The Fill Earthworks ให้บริการงานถมที่ดิน เคลียร์ริ่งพื้นที่ ถมทำถนน ปรับระดับ และเตรียมพื้นที่เกษตรกรรม พร้อมเครื่องมือคำนวณปริมาณดินถมและโปรโมชั่นประเมินหน้างานฟรี พร้อมใบเสนอราคา">
   <title>The Fill Earthworks | บริการถมที่ดิน ปรับระดับพื้นที่ และเครื่องมือคำนวณปริมาณดินถม</title>
   <link rel="icon" type="image/png" href="./brand/logo-color-circle.png">
-  <script type="module" crossorigin src="./assets/index-Bb9r86qQ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-V_-vgQc4.css">
+  <script type="module" crossorigin src="./assets/index-Cja-JjmL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CcpWrMde.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
@@ -57,7 +57,13 @@
       </button>
     </div>
     <svg id="scroll-progress-bar" class="scroll-progress" viewBox="0 0 1000 3" preserveAspectRatio="none" aria-hidden="true">
-      <rect id="scroll-progress-fill" x="0" y="0" width="0" height="3" fill="#C99E52"></rect>
+      <defs>
+        <linearGradient id="scroll-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#4EA5D8"></stop>
+          <stop offset="100%" stop-color="#7BB661"></stop>
+        </linearGradient>
+      </defs>
+      <rect id="scroll-progress-fill" x="0" y="0" width="0" height="3" fill="url(#scroll-grad)"></rect>
     </svg>
   </header>
 
@@ -208,16 +214,16 @@
           <div class="lab-grid">
             <div class="lab-diagram-box">
               <svg id="compaction-svg" viewBox="0 0 420 220" role="img" aria-label="แผนภาพโครงสร้างชั้นดินบดอัดเปรียบเทียบช่องว่างอากาศ">
-                <rect x="0" y="0" width="420" height="220" fill="#F9FBFA"></rect>
-                <rect x="24" y="168" width="372" height="34" fill="#D8E2DF"></rect>
-                <text x="210" y="189" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ชั้นดินเดิม</text>
-                <rect x="24" y="128" width="372" height="38" fill="#6BAE72" opacity="0.28" stroke="#24662D" stroke-width="1.5"></rect>
-                <rect x="24" y="88" width="372" height="38" fill="#6BAE72" opacity="0.38" stroke="#24662D" stroke-width="1.5"></rect>
-                <rect x="24" y="48" width="372" height="38" fill="#6BAE72" opacity="0.52" stroke="#24662D" stroke-width="1.5"></rect>
-                <text x="210" y="71" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ชั้นที่ 3 — บดอัดแน่น ลดโพรงอากาศ</text>
-                <text x="210" y="111" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ชั้นที่ 2 — บดอัดแน่น ลดโพรงอากาศ</text>
-                <text x="210" y="151" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ชั้นที่ 1 — บดอัดแน่น ลดโพรงอากาศ</text>
-                <text x="210" y="28" text-anchor="middle" font-size="12" fill="#014D43" font-weight="700">โครงสร้างการถมบดอัดทีละชั้น (Air Voids ต่ำ)</text>
+                <rect x="0" y="0" width="420" height="220" fill="#F6FBFE"></rect>
+                <rect x="24" y="168" width="372" height="34" fill="#D4E3EE"></rect>
+                <text x="210" y="189" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">ชั้นดินเดิม</text>
+                <rect x="24" y="128" width="372" height="38" fill="#7BB661" opacity="0.28" stroke="#075E50" stroke-width="1.5"></rect>
+                <rect x="24" y="88" width="372" height="38" fill="#7BB661" opacity="0.38" stroke="#075E50" stroke-width="1.5"></rect>
+                <rect x="24" y="48" width="372" height="38" fill="#7BB661" opacity="0.52" stroke="#075E50" stroke-width="1.5"></rect>
+                <text x="210" y="71" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">ชั้นที่ 3 — บดอัดแน่น ลดโพรงอากาศ</text>
+                <text x="210" y="111" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">ชั้นที่ 2 — บดอัดแน่น ลดโพรงอากาศ</text>
+                <text x="210" y="151" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">ชั้นที่ 1 — บดอัดแน่น ลดโพรงอากาศ</text>
+                <text x="210" y="28" text-anchor="middle" font-size="12" fill="#075E50" font-weight="700">โครงสร้างการถมบดอัดทีละชั้น (Air Voids ต่ำ)</text>
               </svg>
               <div class="lab-sim-bar">
                 <button id="btn-sim-load" class="btn btn--secondary lab-sim-btn" type="button" aria-pressed="false">
@@ -500,11 +506,11 @@
 
               <div class="svg-blueprint">
                 <svg id="plot-svg" viewBox="0 0 440 230" role="img" aria-label="ผังจำลองขอบเขตแปลงสี่เหลี่ยมที่ดิน">
-                  <rect x="0" y="0" width="440" height="230" fill="#F9FBFA"></rect>
-                  <rect data-role="plot-rect" x="120" y="52" width="132" height="132" fill="#EDF3F1" stroke="#014D43" stroke-width="2.2"></rect>
-                  <text x="186" y="34" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">กว้าง 20 ม.</text>
-                  <text x="274" y="122" text-anchor="start" font-size="12" fill="#0B2420" font-weight="700">ยาว 20 ม.</text>
-                  <text x="186" y="122" text-anchor="middle" font-size="13.5" fill="#014D43" font-weight="700">400 ตร.ม.</text>
+                  <rect x="0" y="0" width="440" height="230" fill="#F6FBFE"></rect>
+                  <rect data-role="plot-rect" x="120" y="52" width="132" height="132" fill="#E8F5FC" stroke="#075E50" stroke-width="2.2"></rect>
+                  <text x="186" y="34" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">กว้าง 20 ม.</text>
+                  <text x="274" y="122" text-anchor="start" font-size="12" fill="#092B26" font-weight="700">ยาว 20 ม.</text>
+                  <text x="186" y="122" text-anchor="middle" font-size="13.5" fill="#075E50" font-weight="700">400 ตร.ม.</text>
                 </svg>
                 <p id="plot-dims-note" class="svg-blueprint__caption">ผังแปลงสี่เหลี่ยม 20 × 20 ม. · เส้นรอบแปลง 80 ม.</p>
               </div>
@@ -612,11 +618,11 @@
 
               <div class="svg-blueprint">
                 <svg id="cross-section-svg" viewBox="0 0 560 190" role="img" aria-label="ภาพตัดขวางระดับดินถมและรูปแบบขอบแปลง">
-                  <rect x="0" y="0" width="560" height="190" fill="#F9FBFA"></rect>
-                  <rect x="36" y="140" width="488" height="34" fill="#D8E2DF"></rect>
-                  <text x="280" y="161" text-anchor="middle" font-size="12" fill="#0B2420" font-weight="700">ระดับดินเดิม</text>
-                  <rect x="76" y="96" width="408" height="44" fill="#6BAE72" fill-opacity="0.34" stroke="#014D43" stroke-width="2"></rect>
-                  <text x="280" y="82" text-anchor="middle" font-size="12.5" fill="#014D43" font-weight="700">ถมเต็มพื้นที่แปลง · ความสูง +1.00 ม.</text>
+                  <rect x="0" y="0" width="560" height="190" fill="#F6FBFE"></rect>
+                  <rect x="36" y="140" width="488" height="34" fill="#D4E3EE"></rect>
+                  <text x="280" y="161" text-anchor="middle" font-size="12" fill="#092B26" font-weight="700">ระดับดินเดิม</text>
+                  <rect x="76" y="96" width="408" height="44" fill="#7BB661" fill-opacity="0.34" stroke="#075E50" stroke-width="2"></rect>
+                  <text x="280" y="82" text-anchor="middle" font-size="12.5" fill="#075E50" font-weight="700">ถมเต็มพื้นที่แปลง · ความสูง +1.00 ม.</text>
                 </svg>
               </div>
             </section>
@@ -704,15 +710,23 @@
               ก่อนเริ่มถมดินควรสำรวจสภาพดินเดิม ระดับถนนสาธารณะด้านหน้าแปลง การระบายน้ำรอบแปลง รวมถึงปฏิบัติตามเกณฑ์พื้นที่และระยะเว้นชายขอบตาม พ.ร.บ. การขุดดินและถมดิน พ.ศ. 2543 และกฎกระทรวง พ.ศ. 2548
             </p>
             <div>
-              <strong>แหล่งข้อมูลอ้างอิงกฎหมายและคู่มือเตรียมที่ดิน:</strong>
-              <ul class="essentials-refs">
-                <li>
-                  <a href="https://www.ddproperty.com/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%82%E0%B8%B2%E0%B8%A2/%E0%B8%96%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%94%E0%B8%B4%E0%B8%99-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-11654" target="_blank" rel="noopener noreferrer">คู่มือถมที่ดิน เรื่องต้องรู้ก่อนสร้างบ้าน — DDproperty</a>
-                </li>
-                <li>
-                  <a href="https://justice.in.th/%E0%B8%96%E0%B8%A1%E0%B8%94%E0%B8%B4%E0%B8%99/" target="_blank" rel="noopener noreferrer">กฎหมายการขุดดินและถมดิน พ.ศ. 2543 — Justice.in.th</a>
-                </li>
-              </ul>
+              <strong>คู่มือเตรียมที่ดินและข้อกฎหมายฉบับย่อ — The Fill Earthworks:</strong>
+              <div class="essentials-guides">
+                <button id="btn-guide-prep" class="guide-trigger-btn" type="button" data-guide-id="prep-home">
+                  <span class="guide-trigger-btn__text">
+                    <strong>คู่มือถมที่ดิน เรื่องต้องรู้ก่อนสร้างบ้าน</strong>
+                    <span>วิธีดูระดับดิน เลือกชนิดดิน-หิน และการถมบดอัดทีละชั้น</span>
+                  </span>
+                  <span class="guide-trigger-btn__cta">เปิดอ่าน →</span>
+                </button>
+                <button id="btn-guide-law" class="guide-trigger-btn" type="button" data-guide-id="earthfill-law">
+                  <span class="guide-trigger-btn__text">
+                    <strong>กฎหมายการขุดดินและถมดิน พ.ศ. 2543 และกฎกระทรวง พ.ศ. 2548</strong>
+                    <span>เกณฑ์พื้นที่ 1,600 / 2,000 ตร.ม. ทางระบายน้ำ และระยะเว้นฐานเนิน</span>
+                  </span>
+                  <span class="guide-trigger-btn__cta">เปิดอ่าน →</span>
+                </button>
+              </div>
             </div>
           </div>
 
@@ -920,6 +934,32 @@
       </div>
     </div>
   </footer>
+
+  <!-- In-Site Knowledge Pop-up Modal -->
+  <div id="knowledge-modal-backdrop" class="knowledge-modal-backdrop" hidden></div>
+  <div id="knowledge-modal" class="knowledge-modal" role="dialog" aria-modal="true" aria-labelledby="knowledge-modal-title" hidden>
+    <div class="knowledge-modal__dialog">
+      <div class="knowledge-modal__head">
+        <div class="knowledge-modal__top-row">
+          <span id="knowledge-modal-badge" class="knowledge-modal__badge">คู่มือเตรียมที่ดินก่อนสร้างบ้าน</span>
+          <button id="btn-close-knowledge-modal" class="knowledge-modal__close" type="button" aria-label="ปิดหน้าต่างคู่มือ">ปิด ✕</button>
+        </div>
+        <h3 id="knowledge-modal-title" class="knowledge-modal__title">เรื่องต้องรู้ก่อนถมที่ดินและสร้างบ้าน</h3>
+        <p id="knowledge-modal-lead" class="knowledge-modal__lead"></p>
+        <div class="knowledge-modal__tabs" role="tablist" aria-label="สลับหัวข้อคู่มือ">
+          <button class="kmodal__tab is-active" type="button" role="tab" aria-selected="true" data-modal-guide-tab="prep-home">เรื่องต้องรู้ก่อนสร้างบ้าน</button>
+          <button class="kmodal__tab" type="button" role="tab" aria-selected="false" data-modal-guide-tab="earthfill-law">กฎหมายขุดดินและถมดิน</button>
+        </div>
+      </div>
+
+      <div id="knowledge-modal-body" class="knowledge-modal__body"></div>
+
+      <div class="knowledge-modal__foot">
+        <span class="knowledge-modal__foot-note">สรุปข้อมูลโดย The Fill Earthworks · ประเมินหน้างานฟรี</span>
+        <button id="btn-modal-contact" class="btn btn--primary" type="button">นัดประเมินหน้างานฟรี →</button>
+      </div>
+    </div>
+  </div>
 
 </body>
 </html>
