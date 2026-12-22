@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com http://127.0.0.1:* http://localhost:*; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com http://127.0.0.1:* http://localhost:*; object-src 'none'; base-uri 'self'; form-action 'self';">
   <meta name="description" content="The Fill Earthworks ให้บริการงานถมที่ดิน เคลียร์ริ่งพื้นที่ ถมทำถนน ปรับระดับ และเตรียมพื้นที่เกษตรกรรม พร้อมเครื่องมือคำนวณปริมาณดินถมและโปรโมชั่นประเมินหน้างานฟรี พร้อมใบเสนอราคา">
   <title>The Fill Earthworks | บริการถมที่ดิน ปรับระดับพื้นที่ และเครื่องมือคำนวณปริมาณดินถม</title>
   <link rel="icon" type="image/png" href="./brand/logo-color-circle.png">
-  <script type="module" crossorigin src="./assets/index-BtbKnXf7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Ci7Z1tT9.css">
+  <script type="module" crossorigin src="./assets/index-DuggVWUY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DN_ZS6Vz.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
@@ -42,6 +42,7 @@
         <a class="nav-link" href="#services">บริการของเรา</a>
         <a class="nav-link" href="#compaction">การถมบดอัด</a>
         <a class="nav-link" href="#materials">ดินและหิน</a>
+        <a class="nav-link" href="#portfolio">ผลงานของเรา</a>
         <a class="nav-link" href="#calculator">คำนวณปริมาณดิน</a>
         <a class="nav-link" href="#essentials">เรื่องควรรู้ก่อนถม</a>
         <a class="nav-link nav-link--cta" href="#contact">ประเมินหน้างานฟรี</a>
@@ -78,6 +79,7 @@
       <a class="nav-link" href="#services">บริการของเรา</a>
       <a class="nav-link" href="#compaction">การถมบดอัด VS ดินหลวม</a>
       <a class="nav-link" href="#materials">ประเภทดินและหิน</a>
+      <a class="nav-link" href="#portfolio">ผลงานของเรา</a>
       <a class="nav-link" href="#calculator">เครื่องมือคำนวณปริมาณดิน</a>
       <a class="nav-link" href="#essentials">สิ่งที่ควรรู้ก่อนการถม</a>
       <a class="nav-link nav-link--cta" href="#contact">ขอประเมินหน้างานฟรี</a>
@@ -117,13 +119,31 @@
           </div>
         </div>
 
-        <div class="survey-frame survey-frame--dark" role="region" aria-label="พื้นที่สงวนสำหรับภาพถ่ายหน้างานจริง">
-          <span class="survey-frame__corner survey-frame__corner--tl" aria-hidden="true"></span>
-          <span class="survey-frame__corner survey-frame__corner--tr" aria-hidden="true"></span>
-          <span class="survey-frame__corner survey-frame__corner--bl" aria-hidden="true"></span>
-          <span class="survey-frame__corner survey-frame__corner--br" aria-hidden="true"></span>
-          <img class="survey-frame__logo" src="./brand/logo-color-circle.png" alt="ตราสัญลักษณ์ The Fill Earthworks" width="140" height="140">
-          <p class="survey-frame__caption">พื้นที่สงวนสำหรับภาพถ่ายหน้างานจริงและเครื่องจักร — The Fill Earthworks</p>
+        <div class="hero-video-card" role="region" aria-label="วิดีโอเครื่องจักรและทีมงานหน้างานจริง">
+          <div class="hero-video-card__frame">
+            <video
+              id="hero-showcase-video"
+              class="hero-video-card__video"
+              src="./media/hero-fleet.mp4"
+              poster="./media/hero-fleet-poster.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              aria-label="วิดีโอขบวนรถบรรทุกสิบล้อดัมพ์และเครื่องจักรหนัก The Fill Earthworks"
+            ></video>
+            <button
+              id="btn-open-hero-video"
+              class="hero-video-card__overlay-btn"
+              type="button"
+              aria-label="เปิดดูวิดีโอเครื่องจักรขนาดใหญ่"
+            >
+              <span class="hero-video-card__top-badge">วิดีโอเครื่องจักรหน้างานจริง</span>
+              <span class="hero-video-card__zoom-pill">คลิกเพื่อขยายใหญ่ ⤢</span>
+            </button>
+          </div>
+          <p class="hero-video-card__caption">ขบวนรถดัมพ์สิบล้อและเครื่องจักรหนักหน้างานจริง — กดที่วิดีโอเพื่อดูจอใหญ่พร้อมเสียง</p>
         </div>
       </div>
     </section>
@@ -170,13 +190,18 @@
               </ul>
             </div>
 
-            <div class="survey-frame survey-frame--light">
-              <span class="survey-frame__corner survey-frame__corner--tl" aria-hidden="true"></span>
-              <span class="survey-frame__corner survey-frame__corner--tr" aria-hidden="true"></span>
-              <span class="survey-frame__corner survey-frame__corner--bl" aria-hidden="true"></span>
-              <span class="survey-frame__corner survey-frame__corner--br" aria-hidden="true"></span>
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="110" height="110">
-              <p class="survey-frame__caption">พื้นที่สงวนสำหรับภาพถ่ายผลงานจริงในหมวดบริการนี้</p>
+            <div class="service-carousel" role="region" aria-label="แกลเลอรีภาพและวิดีโอตัวอย่างบริการ">
+              <div class="service-carousel__viewport">
+                <div id="service-carousel-track" class="service-carousel__track"></div>
+                <button id="btn-service-prev" class="service-carousel__arrow service-carousel__arrow--prev" type="button" aria-label="ภาพก่อนหน้า">‹</button>
+                <button id="btn-service-next" class="service-carousel__arrow service-carousel__arrow--next" type="button" aria-label="ภาพถัดไป">›</button>
+              </div>
+              <div class="service-carousel__bar">
+                <span id="service-carousel-counter" class="service-carousel__counter tabular-nums">1 / 5</span>
+                <div id="service-carousel-dots" class="service-carousel__dots" role="group" aria-label="เลือกดูภาพตามลำดับ"></div>
+                <button id="btn-service-zoom" class="service-carousel__zoom-btn" type="button">ขยายดูเต็มจอ ⤢</button>
+              </div>
+              <p id="service-carousel-caption" class="service-carousel__caption"></p>
             </div>
           </article>
         </div>
@@ -323,10 +348,10 @@
             </div>
             <h3 class="material-card__title">หน้าดิน</h3>
             <p class="material-card__summary">ดินชั้นบนที่มีอินทรียวัตถุ เหมาะสำหรับงานปรับภูมิทัศน์ จัดสวน หรือเตรียมพื้นที่เพื่อการเกษตรและการเพาะปลูก</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหน้าดินจริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างหน้าดิน">
+              <img class="material-card__img" src="./media/mat-topsoil.jpg" alt="ตัวอย่างหน้าดินดำร่วนซุยสำหรับจัดสวนและการเกษตร" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="หน้าดิน">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
@@ -337,10 +362,10 @@
             </div>
             <h3 class="material-card__title">ดินดาน / ดินซีแล็ก</h3>
             <p class="material-card__summary">เนื้อดินมีความแน่นและยึดเกาะตัวได้ดี เหมาะกับงานถมเพื่อรองรับน้ำหนัก งานถมบดอัด สร้างบ้าน / อาคาร</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างดินดาน / ดินซีแล็กจริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างดินดาน / ดินซีแล็ก">
+              <img class="material-card__img" src="./media/mat-shale.jpg" alt="ตัวอย่างดินดาน / ดินซีแล็กเนื้อแน่นสำหรับถมสร้างบ้านและอาคาร" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="ดินดาน / ดินซีแล็ก">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
@@ -351,10 +376,10 @@
             </div>
             <h3 class="material-card__title">ดินเปียก / ดินดำ</h3>
             <p class="material-card__summary">ดินที่มีความชื้นและเนื้อดินสีเข้ม เหมาะกับการถมปรับพื้นที่ตามสภาพหน้างาน เมื่อดินเซตตัวแน่น มีความแข็งแรง ทนทานสูง รับน้ำหนักได้ดี</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างดินเปียก / ดินดำจริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างดินเปียก / ดินดำ">
+              <img class="material-card__img" src="./media/mat-wet-soil.jpg" alt="ตัวอย่างดินเปียก / ดินดำในงานถมปรับพื้นที่และแต่งขอบสโลป" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="ดินเปียก / ดินดำ">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
@@ -369,10 +394,10 @@
               <li>1.2 หินเบอร์ ⅜</li>
             </ul>
             <p class="material-card__summary">หินคัดขนาดมาตรฐานสำหรับงานโครงสร้าง งานรองพื้น งานระบายน้ำ และงานปรับปรุงผิวหน้างาน</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหินเบอร์ ¾ และหินเบอร์ ⅜ จริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างหินเกล็ด">
+              <img class="material-card__img" src="./media/mat-gravel.jpg" alt="ตัวอย่างหินเกล็ดคัดขนาดมาตรฐานสำหรับงานถนนและระบายน้ำ" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="หินเกล็ด (หินเบอร์ ¾ / หินเบอร์ ⅜)">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
@@ -383,10 +408,10 @@
             </div>
             <h3 class="material-card__title">หินคลุก</h3>
             <p class="material-card__summary">หินผสมฝุ่นหินที่บดอัดแน่นรับน้ำหนักได้ดี ใช้สำหรับทำพื้นถนน ลานจอดรถ ระบายน้ำดี</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างหินคลุกจริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างหินคลุก">
+              <img class="material-card__img" src="./media/mat-crusher-run.jpg" alt="ตัวอย่างหินคลุกสำหรับทำพื้นถนนและลานจอดรถบดอัดแน่น" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="หินคลุก">เลือกวัสดุนี้ขอประเมิน →</button>
           </article>
 
@@ -397,11 +422,151 @@
             </div>
             <h3 class="material-card__title">ดินลูกรัง</h3>
             <p class="material-card__summary">ดินผสมหิน กรวด และทราย เหมาะสำหรับงานบดอัด ทำถนน ทางเข้าพื้นที่ และงานปรับระดับที่ต้องการความแน่นตัว ไม่ยุบตัวง่าย</p>
-            <div class="survey-frame survey-frame--light survey-frame--sample">
-              <img class="survey-frame__logo" src="./brand/logo-color-transparent.png" alt="โลโก้ The Fill Earthworks" width="68" height="68">
-              <p class="survey-frame__caption">พื้นที่สงวนภาพตัวอย่างดินลูกรังจริง</p>
-            </div>
+            <button class="material-card__media" type="button" data-material-zoom aria-label="ขยายดูภาพตัวอย่างดินลูกรัง">
+              <img class="material-card__img" src="./media/mat-laterite.jpg" alt="ตัวอย่างดินลูกรังสีน้ำตาลแดงคัดหินกรวดสำหรับทำถนนบดอัด" loading="eager">
+              <span class="material-card__zoom-pill">ขยายดูภาพ ⤢</span>
+            </button>
             <button class="material-card__action" type="button" data-select-material="ดินลูกรัง">เลือกวัสดุนี้ขอประเมิน →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section ("ผลงานของเรา") -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">ผลงานของเรา</h2>
+          <p class="section-lead">
+            ตัวอย่างหน้างานจริงจากทีมเครื่องจักร The Fill Earthworks ทั้งงานถมบดอัดพื้นที่อาคาร แปลงใหญ่ ทำถนนหินคลุก เคลียร์ริ่ง และขุดร่องเกษตรกรรม — กดที่การ์ดเพื่อเปิดชมภาพและวิดีโอเต็มอัลบั้ม
+          </p>
+        </header>
+
+        <div id="portfolio-tabs" class="portfolio-tabs" role="group" aria-label="ตัวกรองหมวดผลงาน">
+          <button class="portfolio-tab is-active" type="button" data-portfolio-filter="all" aria-pressed="true">ทั้งหมด (7 โครงการ)</button>
+          <button class="portfolio-tab" type="button" data-portfolio-filter="earthfill" aria-pressed="false">ถมที่ดินและบดอัด</button>
+          <button class="portfolio-tab" type="button" data-portfolio-filter="road" aria-pressed="false">ทำถนนหินคลุก</button>
+          <button class="portfolio-tab" type="button" data-portfolio-filter="clearing-agri" aria-pressed="false">เคลียร์ริ่งและเกษตร</button>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid">
+          <article class="portfolio-card portfolio-card--span-4 portfolio-card--featured" data-portfolio-id="project-swu-ongkharak" data-portfolio-category="earthfill">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-2-b.jpg" alt="รถบดอัดดินปฏิบัติงานปรับพื้นที่หน้างานโรงพยาบาล มศว. องครักษ์" loading="eager">
+                <span class="portfolio-card__cat">งานถมบดอัดพื้นที่อาคาร</span>
+                <span class="portfolio-card__count">3 ภาพ + 1 วิดีโอ</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">อ.องครักษ์ จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการพัฒนาและบดอัดพื้นที่ โรงพยาบาล มศว. องครักษ์</h3>
+                <p class="portfolio-card__highlight">ถมปรับระดับ + บดอัดชั้นฐานด้วยรถบดมาตรฐาน</p>
+                <p class="portfolio-card__summary">ถมดินปรับระดับพื้นที่ขนาดใหญ่ภายในเขตโครงการโรงพยาบาล พร้อมใช้รถบดอัดดินทุกชั้นเพื่อลดโพรงอากาศและเตรียมความพร้อมสำหรับงานก่อสร้างและลานอเนกประสงค์</p>
+                <span class="portfolio-card__cta">เปิดชมวิดีโอและภาพหน้างาน →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-2" data-portfolio-id="project-aerial-tract" data-portfolio-category="earthfill">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-1-a.jpg" alt="ภาพมุมสูงแสดงแปลงที่ดินขนาดใหญ่ที่กำลังถมและวางแนวถนน" loading="eager">
+                <span class="portfolio-card__cat">งานถมแปลงขนาดใหญ่</span>
+                <span class="portfolio-card__count">2 ภาพมุมสูง</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก และปริมณฑล</div>
+                <h3 class="portfolio-card__title">โครงการถมพัฒนาแปลงขนาดใหญ่พร้อมแนวถนนเชื่อมแปลง</h3>
+                <p class="portfolio-card__highlight">วางผังแนวถนนคู่ + ยกระดับแปลงดินหลายจุด</p>
+                <p class="portfolio-card__summary">ถมดินยกระดับพื้นที่กว้างจากทุ่งนาเดิม พร้อมเปิดแนวถนนลูกรังสำหรับรถบรรทุกและกำหนดขอบแปลงเป็นระเบียบชัดเจน</p>
+                <span class="portfolio-card__cta">เปิดชมภาพมุมสูง →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-2" data-portfolio-id="project-crusher-road" data-portfolio-category="road">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-4-c.jpg" alt="รถบดอัดถนนหินคลุกปรับผิวทางเรียบตลอดสาย" loading="eager">
+                <span class="portfolio-card__cat">ทำถนนหินคลุก</span>
+                <span class="portfolio-card__count">4 ภาพหน้างาน</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการก่อสร้างถนนหินคลุกและบดอัดชั้นทาง</h3>
+                <p class="portfolio-card__highlight">ปูหินคลุกตลอดสาย + บดอัดเรียบแน่น</p>
+                <p class="portfolio-card__summary">ถมปรับโครงสร้างพื้นทางและลงหินคลุกตลอดแนวถนนพร้อมรถบดอัดให้แน่นตัวสม่ำเสมอ ทนแรงกดทับจากรถบรรทุก</p>
+                <span class="portfolio-card__cta">เปิดชม 4 ภาพหน้างาน →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-2" data-portfolio-id="project-slope-pond" data-portfolio-category="earthfill">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-3-b.jpg" alt="แปลงที่ดินถมยกระดับและปักธงกำหนดระดับแปลง" loading="eager">
+                <span class="portfolio-card__cat">งานถมแต่งขอบสโลป</span>
+                <span class="portfolio-card__count">2 ภาพหน้างาน</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการถมดินเปียกแต่งคันสโลปรอบแปลงติดถนน</h3>
+                <p class="portfolio-card__highlight">แต่งขอบสโลปป้องกันดินสไลด์ + จัดแนวเขตชัดเจน</p>
+                <p class="portfolio-card__summary">ถมยกระดับแปลงดินจากระดับพื้นที่ต่ำติดถนน พร้อมตบแต่งขอบลาดสโลปรอบแปลงให้มั่นคงและกำหนดแนวเขตชัดเจน</p>
+                <span class="portfolio-card__cta">เปิดชมภาพหน้างาน →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-2" data-portfolio-id="project-fenced-residential" data-portfolio-category="earthfill">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-6-a.jpg" alt="ลานดินถมบดอัดเรียบสม่ำเสมอภายในแนวกำแพงรั้วสำเร็จรูป" loading="eager">
+                <span class="portfolio-card__cat">งานถมพื้นที่สร้างบ้าน</span>
+                <span class="portfolio-card__count">3 ภาพหน้างาน</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการถมบดอัดพื้นที่สร้างบ้านภายในแนวรั้วสำเร็จรูป</h3>
+                <p class="portfolio-card__highlight">คุมระดับเสมอแนวรั้ว + บดอัดแน่นพร้อมก่อสร้าง</p>
+                <p class="portfolio-card__summary">ลงดินถมภายในพื้นที่ล้อมรั้วคอนกรีต ปาดเกลี่ยชิดแนวขอบกำแพงอย่างระมัดระวัง และบดอัดด้วยรถบดให้ได้ระดับเรียบ</p>
+                <span class="portfolio-card__cta">เปิดชม 3 ภาพหน้างาน →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-3" data-portfolio-id="project-clearing-site" data-portfolio-category="clearing-agri">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-7-a.jpg" alt="รถแบ็คโฮ KOBELCO กำลังเคลียร์ริ่งเปิดพื้นที่รกร้าง" loading="eager">
+                <span class="portfolio-card__cat">งานเคลียร์ริ่งพื้นที่</span>
+                <span class="portfolio-card__count">2 ภาพหน้างาน</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการเคลียร์ริ่งพื้นที่รกร้างเปิดหน้างานก่อสร้าง</h3>
+                <p class="portfolio-card__highlight">บุกเบิกเปิดป่าหญ้า + ปรับเปิดหน้าดินพร้อมพัฒนา</p>
+                <p class="portfolio-card__summary">เข้าเคลียร์ริ่งพื้นที่รกร้างด้วยรถแบ็คโฮเพื่อเปิดหน้างานให้สะอาด มองเห็นระดับพื้นที่และพร้อมสำหรับงานสำรวจหรือถมดิน</p>
+                <span class="portfolio-card__cta">เปิดชมภาพก่อน-หลังเคลียร์ริ่ง →</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="portfolio-card portfolio-card--span-3" data-portfolio-id="project-agri-canal" data-portfolio-category="clearing-agri">
+            <button class="portfolio-card__trigger" type="button" data-open-portfolio>
+              <div class="portfolio-card__media">
+                <img class="portfolio-card__img" src="./media/proj-5-a.jpg" alt="ร่องน้ำเก็บน้ำเกษตรและคันดินยกร่องปลูกต้นไม้พร้อมรถแบ็คโฮ" loading="eager">
+                <span class="portfolio-card__cat">เตรียมพื้นที่เกษตร</span>
+                <span class="portfolio-card__count">2 ภาพหน้างาน</span>
+              </div>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__meta">จ.นครนายก</div>
+                <h3 class="portfolio-card__title">โครงการขุดร่องน้ำและยกร่องสวนเกษตรกรรม</h3>
+                <p class="portfolio-card__highlight">ขุดคลองเก็บน้ำ + ขึ้นคันแปลงเพาะปลูก</p>
+                <p class="portfolio-card__summary">ออกแบบและขุดร่องน้ำสำหรับกักเก็บน้ำใช้ในสวน พร้อมนำดินขึ้นปั้นคันแปลงยกร่องให้เหมาะต่อการระบายน้ำและการปลูกไม้ผล</p>
+                <span class="portfolio-card__cta">เปิดชมภาพขุดร่องสวน →</span>
+              </div>
+            </button>
           </article>
         </div>
       </div>
@@ -915,6 +1080,7 @@
             <li><a href="#services">งานถมที่ดินและเคลียร์ริ่งพื้นที่</a></li>
             <li><a href="#compaction">การถมบดอัด VS ถมไม่บดอัด</a></li>
             <li><a href="#materials">ประเภทของดินและหิน</a></li>
+            <li><a href="#portfolio">ผลงานของเราที่ผ่านมา</a></li>
             <li><a href="#calculator">เครื่องมือคำนวณปริมาณดินถม</a></li>
           </ul>
         </div>
@@ -959,6 +1125,27 @@
         <span class="knowledge-modal__foot-note">สรุปข้อมูลโดย The Fill Earthworks · ประเมินหน้างานฟรี</span>
         <button id="btn-modal-contact" class="btn btn--primary" type="button">นัดประเมินหน้างานฟรี →</button>
       </div>
+    </div>
+  </div>
+
+  <!-- Unified Image & Video Lightbox Modal -->
+  <div id="media-lightbox-backdrop" class="media-lightbox-backdrop" hidden></div>
+  <div id="media-lightbox" class="media-lightbox" role="dialog" aria-modal="true" aria-labelledby="media-lightbox-title" hidden>
+    <div class="media-lightbox__dialog">
+      <div class="media-lightbox__head">
+        <div class="media-lightbox__meta">
+          <span id="media-lightbox-badge" class="media-lightbox__badge">สื่อหน้างานจริง</span>
+          <span id="media-lightbox-counter" class="media-lightbox__counter tabular-nums">1 / 1</span>
+        </div>
+        <h3 id="media-lightbox-title" class="media-lightbox__title">รายละเอียดภาพและวิดีโอหน้างาน</h3>
+        <button id="btn-close-media-lightbox" class="media-lightbox__close" type="button" aria-label="ปิดหน้าต่างแสดงภาพและวิดีโอ">ปิด ✕</button>
+      </div>
+      <div class="media-lightbox__viewport">
+        <div id="media-lightbox-stage" class="media-lightbox__stage"></div>
+        <button id="btn-lightbox-prev" class="media-lightbox__nav media-lightbox__nav--prev" type="button" aria-label="ภาพก่อนหน้า">‹</button>
+        <button id="btn-lightbox-next" class="media-lightbox__nav media-lightbox__nav--next" type="button" aria-label="ภาพถัดไป">›</button>
+      </div>
+      <p id="media-lightbox-caption" class="media-lightbox__caption"></p>
     </div>
   </div>
 
